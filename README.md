@@ -78,7 +78,7 @@ Schematics and multi-layer PCB layouts were designed in **Altium Designer**:
 
 | Unit | Relay OFF | Relay ON |
 |---|---|---|
-| **Base Unit** | 0.64 W | 1.12 W |
+| **Base Unit** | 0.04 W | 1.12 W |
 | **Modular Slave Unit (each)** | 0.04 W | 0.52 W |
 
 ## Enclosure (`Enclosure/`)
